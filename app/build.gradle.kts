@@ -49,16 +49,16 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
 
     // Firebase
-    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.auth)
     implementation(libs.firebase.database)
 
     // Navigation
-    implementation("androidx.navigation:navigation-runtime-ktx:2.10.2")
-    implementation("androidx.navigation:navigation-compose:2.10.2")
+    implementation(libs.androidx.navigation.runtime.ktx)
+    implementation(libs.androidx.navigation.compose)
 
     // Icons
-    implementation("androidx.compose.material:material-icons-core:1.7.8")
+    implementation(libs.androidx.compose.material.icons.core)
 
     // Testing
     testImplementation(libs.junit)
@@ -70,4 +70,24 @@ dependencies {
     // Debug
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
+
+    //coil
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
+  //retrofit
+    implementation(libs.retrofit)
+  // gson converter
+    implementation(libs.converter.gson)
+//    implementation(libs.logging.interceptor)
+
+//cloudinary
+    implementation(libs.cloudinary.android)
+
+
+
+
+
+
+
+
 }
